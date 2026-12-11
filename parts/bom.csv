@@ -1,0 +1,12 @@
+tier,part,price_usd,qty,first_used_in_stage,vendor,url,checked,notes
+core,raspberry pi pico 2,5.00,1,3,raspberry pi,https://www.raspberrypi.com/products/raspberry-pi-pico-2/,2026-12-11,vendor page says available now from $5; the base board has no header pins
+core,adafruit mpu-6050 6-dof accel and gyro breakout,12.95,1,3,adafruit,https://www.adafruit.com/product/3886,2026-12-11,"older chip, cheap and very well documented"
+core,adafruit vl53l0x time of flight distance sensor,14.95,1,3,adafruit,https://www.adafruit.com/product/3317,2026-12-11,about 30 to 1000 mm
+core,adafruit tb6612 1.2a dc/stepper motor driver breakout,6.95,1,4,adafruit,https://www.adafruit.com/product/2448,2026-12-11,needs at least 4.5 v for the motors; light soldering
+core,tt gearbox motor 3 to 6 v,2.95,2,4,adafruit,https://www.adafruit.com/product/3777,2026-12-11,2 x $2.95 = $5.90
+core,tower pro sg92r micro servo,5.95,1,7,adafruit,https://www.adafruit.com/product/169,2026-12-11,
+optional,pololu 50:1 micro metal gearmotor hp 6v with extended motor shaft,24.95,2,"4, 7",pololu,https://www.pololu.com/product/2213,2026-12-11,"for closed-loop speed (stage 4) and the self-balancing stretch goal (stage 7); price is per motor; the encoder kit needs the extended shaft version; stall current listed at 1.6 a at 6 v, above the tb6612 1.2 a rating"
+optional,pololu magnetic encoder pair kit 12 cpr,9.95,1,"4, 7",pololu,https://www.pololu.com/product/3081,2026-12-11,12 counts per motor shaft turn; one kit covers two motors; needs extended back shaft motors
+optional,adafruit ina219 current sensor breakout,9.95,1,4,adafruit,https://www.adafruit.com/product/904,2026-12-11,"26 v, 3.2 a max; for measuring motor current without a meter"
+optional,raspberry pi pico 2 (second board as debug probe),5.00,1,5,raspberry pi,https://www.raspberrypi.com/products/raspberry-pi-pico-2/,2026-12-11,the pico documentation shows how
+optional,so-101 arm (one arm),121.94,1,9,open source repo bom,https://github.com/TheRobotStudio/SO-ARM100,2026-12-11,repo bill of materials; $229.88 for a leader and follower pair; 3d printed parts not in the table; prices vary by region
